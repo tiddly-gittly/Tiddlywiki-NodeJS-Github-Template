@@ -6,7 +6,7 @@
     "update": "npm-check-updates -u"
   },
   "devDependencies": {
-    "html-minifier-terser": "7.2.0",
+    "html-minifier-terser": "8.0.0",
     "npm-check-updates": "^23.1.1",
     "rimraf": "^6.1.4",
     "tiddlywiki": "^5.4.1",
